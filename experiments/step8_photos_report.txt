@@ -1,0 +1,18 @@
+DEV honest (L0-L3) n=1673; t3 (99th) = 4.7417
+t4: {'D5photo': 4.447, 'C99.5': 4.933, 'C99.8': 5.788, 'C99.9': 5.845}
+TEST photos: 20, honest n=2163, edits n=3840
+det       FPR   CP95ub  pooled     noise brightness      blur  copymove
+D3        1.66%   2.30%  0.703      0.995     0.717     0.173     0.929
+D5photo   2.87%   3.66%  0.835      0.995     0.718     0.691     0.935
+C99.5     2.64%   3.40%  0.827      0.995     0.718     0.662     0.932
+C99.8     1.94%   2.62%  0.815      0.995     0.718     0.617     0.931
+C99.9     1.94%   2.62%  0.814      0.995     0.718     0.610     0.931
+
+D5photo blur gain over D3 = +0.518
+C99.5: rule1 FAIL (non-blur types and pooled within 2 pts)  rule3 ok (blur gain +0.490 vs half +0.259)  rule4 FAIL
+C99.8: rule1 FAIL (non-blur types and pooled within 2 pts)  rule3 ok (blur gain +0.444 vs half +0.259)  rule4 FAIL
+C99.9: rule1 FAIL (non-blur types and pooled within 2 pts)  rule3 ok (blur gain +0.438 vs half +0.259)  rule4 FAIL
+
+Test-oracle (99th pct of TEST honest) TPR, for continuity only:
+  D3: pooled 0.684  blur 0.146
+  D4: pooled 0.251  blur 0.655

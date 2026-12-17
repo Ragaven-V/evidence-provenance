@@ -1,0 +1,46 @@
+
+EDIT: 11 photos, 132 copies
+  per copy flagged: D0 0.61   D3 0.65   D4 advisory 0.61
+    093137: D0  0/12  D3  4/12 (median score    4.1)  D4  3/12  D3 location hits 4/4
+    093146: D0  1/12  D3  0/12 (median score    3.3)  D4 12/12  D3 location hits 0/0
+    093155: D0 12/12  D3 12/12 (median score   58.2)  D4 12/12  D3 location hits 12/12
+    093204: D0 12/12  D3 12/12 (median score    8.9)  D4  3/12  D3 location hits 12/12
+    093217: D0  8/12  D3  0/12 (median score    2.9)  D4 12/12  D3 location hits 0/0
+    093234: D0 12/12  D3 12/12 (median score   36.3)  D4  0/12  D3 location hits 12/12
+    093240: D0  0/12  D3  0/12 (median score    2.8)  D4  0/12  D3 location hits 0/0
+    093247: D0 12/12  D3 12/12 (median score  159.4)  D4 12/12  D3 location hits 12/12
+    093416: D0 12/12  D3 12/12 (median score   26.6)  D4 12/12  D3 location hits 12/12
+    093425: D0 12/12  D3 12/12 (median score   14.5)  D4  2/12  D3 location hits 12/12
+    093434: D0  0/12  D3 10/12 (median score    6.1)  D4 12/12  D3 location hits 10/10
+  per photo (>= 7 of 12): D0 7/11   D3 7/11
+
+SAVED: 5 photos, 60 copies
+  per copy flagged: D0 0.00   D3 0.00   D4 advisory 0.00
+    093141: D0  0/12  D3  0/12 (median score    0.8)  D4  0/12
+    093153: D0  0/12  D3  0/12 (median score    0.8)  D4  0/12
+    093201: D0  0/12  D3  0/12 (median score    0.8)  D4  0/12
+    093212: D0  0/12  D3  0/12 (median score    0.8)  D4  0/12
+    093226: D0  0/12  D3  0/12 (median score    0.8)  D4  0/12
+  per photo (>= 7 of 12): D0 0/5   D3 0/5
+
+EXACT: 16 photos, 192 copies
+  per copy flagged: D0 0.00   D3 0.00   D4 advisory 0.00
+    093137: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093141: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093146: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093153: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093155: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093201: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093204: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093212: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093217: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093226: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093234: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093240: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093247: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093416: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093425: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+    093434: D0  0/12  D3  0/12 (median score    0.0)  D4  0/12
+  per photo (>= 7 of 12): D0 0/16   D3 0/16
+
+PREREGISTERED STATEMENT: D3 detects 7/11 edited photos (need 8), flags 0/5 saved photos (allowed 1) -> NOT SUPPORTED

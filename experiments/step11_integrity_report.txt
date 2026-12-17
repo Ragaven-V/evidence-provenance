@@ -1,0 +1,10 @@
+LOG-LEVEL CLASSES (detected / cases). R1 signed-only, R4 + content with parameters, R5 + witnesses and time windows
+  honest (control)                 R1  0/40   R4  0/40   R5  0/40
+  2 replace                        R1 40/40   R4 40/40   R5 40/40
+  4 reorder                        R1 40/40   R4 40/40   R5 40/40
+  5 fork, head witnessed before    R1  0/20   R4  0/20   R5 20/20
+  6 backdate, after an anchor      R1  0/20   R4  0/20   R5 20/20
+  5 fork, never witnessed          R1  0/20   R4  0/20   R5  0/20
+  6 backdate, no anchor            R1  0/20   R4  0/20   R5  0/20
+  9 honest EXIF                    EXIF voting picks the right parent 40/40   system verdicts unchanged and correct 40/40
+  9 forged EXIF                    EXIF voting picks the right parent  0/40   system verdicts unchanged and correct 40/40

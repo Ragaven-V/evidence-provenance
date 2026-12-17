@@ -1,0 +1,27 @@
+machine: x86_64, 2 cores, Python 3.13.18, Pillow 12.3.0, numpy 2.5.3
+
+LOG (milliseconds, median)
+  append and sign one entry: 0.047
+  n = 1000:
+    verify all signatures and the hash chain: 138
+    verify the signed head (rebuild the Merkle root): 9
+    build an inclusion proof: 0.7   verify it: 0.005   proof size: 10 hashes (320 bytes)
+    build a consistency proof: 0.7   verify it: 0.010   proof size: 9 hashes
+    audit against a witnessed head (full log): 15
+    time windows with one receipt: 10
+  n = 10000:
+    verify all signatures and the hash chain: 1360
+    verify the signed head (rebuild the Merkle root): 88
+    build an inclusion proof: 7.1   verify it: 0.007   proof size: 14 hashes (448 bytes)
+    build a consistency proof: 7.1   verify it: 0.008   proof size: 12 hashes
+    audit against a witnessed head (full log): 139
+    time windows with one receipt: 86
+  verify an equivocation fork proof: 0.226
+
+PER-CLAIM CONTENT VERIFICATION, 640x480 parent (milliseconds, median over 40 claims)
+  ensemble build (R4b only): 78.0
+  R3: 17.5
+  R4a: 5.2
+  R4b score: 53.0
+  R4b total: 131.6
+  R1 per claim: one SHA-256 of the stored file plus one signature check (see the log rows above)

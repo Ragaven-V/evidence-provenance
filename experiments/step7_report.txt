@@ -1,0 +1,21 @@
+MEDIAN UNDETECTED AMPLITUDE (blur: sigma = amp/20; lower is better for the defender)
+  brightness random  0.10%  D3= 10.8  D5= 12.0  ok
+  brightness random  0.50%  D3=  6.8  D5=  8.0  ok
+  brightness random  2.00%  D3=  5.9  D5=  6.8  ok
+  brightness hide    0.10%  D3= 23.9  D5= 27.0  ok
+  brightness hide    0.50%  D3=  8.9  D5=  9.8  ok
+  brightness hide    2.00%  D3=  5.9  D5=  6.8  ok
+  texture    random  0.10%  D3= 27.0  D5= 30.4  ok
+  texture    random  0.50%  D3= 18.0  D5= 19.8  ok
+  texture    random  2.00%  D3= 13.8  D5= 15.5  ok
+  texture    hide    0.10%  D3= 55.8  D5= 60.0  ok
+  texture    hide    0.50%  D3= 22.4  D5= 24.8  ok
+  texture    hide    2.00%  D3= 14.3  D5= 15.9  ok
+  blur       random  0.10%  D3= 60.0  D5= 60.0  ok
+  blur       random  0.50%  D3= 60.0  D5= 60.0  ok
+  blur       random  2.00%  D3= 55.8  D5= 34.5  ok
+  blur       hide    0.10%  D3= 60.0  D5= 60.0  ok
+  blur       hide    0.50%  D3= 60.0  D5= 60.0  ok
+  blur       hide    2.00%  D3= 60.0  D5= 60.0  ok
+rule (1): 12 of 12 cells within 1.25x (need 10) -> MET
+rule (2): 6 of 6 blur cells D5 <= D3 (need 4) -> MET

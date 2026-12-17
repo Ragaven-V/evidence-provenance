@@ -1,0 +1,33 @@
+PRIMARY  TPR@1%FPR (test, mean over seeds):
+  D0: 0.031  (per seed [0.034, 0.004, 0.009, 0.055, 0.053])
+  D1: 0.000  (per seed [0.0, 0.0, 0.0, 0.0, 0.0])
+  D2: 0.045  (per seed [0.043, 0.047, 0.053, 0.039, 0.044])
+  D3: 0.768  (per seed [0.759, 0.778, 0.764, 0.772, 0.769])
+  D3 - D0: +0.737  95% CI [+0.722, +0.747]
+  D3 - D1: +0.768  95% CI [+0.762, +0.773]
+GO (rule from docs/PREREGISTRATION_STEP2.md)
+
+Per edit area (pooled over seeds, oracle thresholds):
+   0.10%  D0=0.00  D1=0.00  D2=0.03  D3=0.73
+   0.25%  D0=0.00  D1=0.00  D2=0.04  D3=0.76
+   0.50%  D0=0.00  D1=0.00  D2=0.04  D3=0.77
+   1.00%  D0=0.00  D1=0.00  D2=0.05  D3=0.78
+   2.00%  D0=0.28  D1=0.00  D2=0.05  D3=0.81
+/usr/local/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+   5.00%  D0=nan  D1=nan  D2=nan  D3=nan
+
+Per edit type:
+  noise     D0=0.05  D1=0.00  D2=0.16  D3=1.00
+  brightnessD0=0.00  D1=0.00  D2=0.00  D3=0.98
+  blur      D0=0.00  D1=0.00  D2=0.01  D3=0.10
+  copymove  D0=0.09  D1=0.00  D2=0.00  D3=0.99
+
+Negatives: share above the oracle threshold, by honest class (should be ~1% overall):
+  L0  n=1200  D0=0.000  D1=0.000  D2=0.000  D3=0.000
+  L1  n=587  D0=0.000  D1=0.000  D2=0.000  D3=0.061
+  L2  n=1200  D0=0.000  D1=0.045  D2=0.045  D3=0.013
+  L3  n=1200  D0=0.045  D1=0.000  D2=0.000  D3=0.000
+  L4  n=1200  D0=0.000  D1=0.000  D2=0.000  D3=0.003

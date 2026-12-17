@@ -1,0 +1,28 @@
+
+===== SYN: derivation claims.  DEV honest n=1632, TEST honest n=2419, TEST attacks n=3240
+rung     FPR   CPub  pooled dify-noise brightness odify-blur y-copymove     splice
+R1     0.00%  0.15%   0.000      0.000      0.000      0.000      0.000      0.000
+R2     1.36%  1.91%   0.035      0.159      0.004      0.030      0.006      0.006
+R3     1.03%  1.52%   0.662      0.985      0.057      0.050      0.911      0.984
+R4a    0.70%  1.12%   0.254      0.233      0.000      0.000      0.302      0.494
+R4b    0.83%  1.27%   0.844      1.000      0.957      0.117      0.991      1.000
+H3 (syn): R4b - best of R1/R2 (R2) = +0.809, 95% CI [+0.799, +0.819], R4b FPR bound 1.27% -> SUPPORTED
+   R4b - R3 = +0.182   R4b - R4a = +0.590
+--- submitted items (R2 and above; R1 flags none). DEV 1% threshold: Hamming distance < 14; shipped rule: <= 10
+   honest originals flagged 0/270 (CP upper 1.4%); with shipped rule 0/270
+   omit-parent    detected 0.493  (shipped rule 0.489)  n=270
+   reencoded-dup  detected 1.000  (shipped rule 1.000)  n=270
+
+===== PHOTO: derivation claims.  DEV honest n=650, TEST honest n=978, TEST attacks n=1296
+rung     FPR   CPub  pooled dify-noise brightness odify-blur y-copymove     splice
+R1     0.00%  0.38%   0.000      0.000      0.000      0.000      0.000      0.000
+R2     0.92%  1.74%   0.005      0.005      0.005      0.005      0.005      0.005
+R3     2.35%  3.51%   0.664      0.986      0.019      0.130      0.875      0.986
+R4a    2.66%  3.87%   0.192      0.157      0.000      0.000      0.116      0.440
+R4b    0.72%  1.47%   0.801      0.995      0.750      0.134      0.926      1.000
+H3 (photo): R4b - best of R1/R2 (R2) = +0.796, 95% CI [+0.779, +0.810], R4b FPR bound 1.47% -> SUPPORTED
+   R4b - R3 = +0.137   R4b - R4a = +0.609
+--- submitted items (R2 and above; R1 flags none). DEV 1% threshold: Hamming distance < 20; shipped rule: <= 10
+   honest originals flagged 12/108 (CP upper 18.6%); with shipped rule 0/108
+   omit-parent    detected 0.574  (shipped rule 0.519)  n=108
+   reencoded-dup  detected 1.000  (shipped rule 1.000)  n=108

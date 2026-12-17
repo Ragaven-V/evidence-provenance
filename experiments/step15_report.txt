@@ -1,0 +1,13 @@
+PART A. Statistic L2e05. Thresholds from DEV honest: DP2 18.954, DP1 0.805, D3 2.734.  TEST: 90 scenes, honest n=810, main-set edits n=2160
+  DP2: honest flagged 3/810 = 0.37% (CP 95% upper 1.08%)   pooled 0.857   noise 1.000  brightness 1.000  blur 0.444  copymove 0.985
+  DP1: honest flagged 5/810 = 0.62% (CP 95% upper 1.43%)   pooled 0.832   noise 0.996  brightness 0.989  blur 0.376  copymove 0.967
+  D3: honest flagged 4/810 = 0.49% (CP 95% upper 1.26%)   pooled 0.778   noise 1.000  brightness 0.981  blur 0.135  copymove 0.994
+  honest flagged per tool (DP2 | D3):  pillow 0|0  opencv 3|0  imagemagick 0|2  ffmpeg 0|1  libvips 0|0  skimage 0|1
+  honest flagged per quality (DP2):  q50 0/225  q75 2/190  q90 1/174  q95 0/221
+  ladder brightness (grey levels on 1%):  1: DP2 0.09 DP1 0.01 D3 0.01   2: DP2 0.49 DP1 0.23 D3 0.01   4: DP2 0.70 DP1 0.39 D3 0.09   8: DP2 0.96 DP1 0.75 D3 0.87
+  ladder texture (noise amplitude on 2%):  3: DP2 0.01 DP1 0.01 D3 0.01   6: DP2 0.34 DP1 0.22 D3 0.06   12: DP2 0.64 DP1 0.38 D3 0.51   24: DP2 0.78 DP1 0.44 D3 0.90
+  ladder blur (sigma on 2%):  1: DP2 0.59 DP1 0.41 D3 0.01   2: DP2 0.70 DP1 0.59 D3 0.21
+  brightness 2 by quality (DP2 | DP1 | D3):  q50 0.00|0.00|0.03  q75 0.51|0.00|0.00  q90 0.73|0.03|0.00  q95 0.80|0.84|0.00
+  RULE 1 (DP2 honest upper bound <= 3%): 1.08% -> ok
+  RULE 2 (DP2 - D3 >= 0.05, CI excludes 0): +0.080, 95% CI [+0.070, +0.090] -> ok
+PART A: DP2 PASSES detection

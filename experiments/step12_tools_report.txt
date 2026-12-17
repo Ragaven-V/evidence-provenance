@@ -1,0 +1,28 @@
+
+SYN: honest copies flagged (count, Clopper-Pearson 95% upper bound); thresholds {'R3': 53.59, 'R4a': 0.02, 'R4b': 2.988}
+  T1-imagemagick  resize n= 93  R3   0 (  3.9%) R4a   1 (  5.8%) R4b   0 (  3.9%)   exact pixels differ: median 63%   median R4b score 1.01
+  T1-imagemagick  crop   n= 87  R3   2 (  8.1%) R4a   1 (  6.2%) R4b   0 (  4.2%)   exact pixels differ: median 91%   median R4b score 1.11
+  -> R4b tolerates T1-imagemagick: 0/180 flagged, upper bound 2.0% -> YES
+  T2-ffmpeg       resize n= 93  R3   0 (  3.9%) R4a   1 (  5.8%) R4b   4 ( 10.6%)   exact pixels differ: median 89%   median R4b score 1.48
+  T2-ffmpeg       crop   n= 87  R3   0 (  4.2%) R4a   3 (  9.7%) R4b   0 (  4.2%)   exact pixels differ: median 94%   median R4b score 1.34
+  -> R4b tolerates T2-ffmpeg: 4/180 flagged, upper bound 5.6% -> NO
+  T3-libvips      resize n= 93  R3   0 (  3.9%) R4a   1 (  5.8%) R4b   0 (  3.9%)   exact pixels differ: median 56%   median R4b score 0.91
+  T3-libvips      crop   n= 87  R3   2 (  8.1%) R4a   1 (  6.2%) R4b   0 (  4.2%)   exact pixels differ: median 84%   median R4b score 0.00
+  -> R4b tolerates T3-libvips: 0/180 flagged, upper bound 2.0% -> YES
+  T4-skimage      resize n= 93  R3   0 (  3.9%) R4a   0 (  3.9%) R4b   0 (  3.9%)   exact pixels differ: median 52%   median R4b score 0.91
+  T4-skimage      crop   n= 87  R3   4 ( 11.4%) R4a   0 (  4.2%) R4b   0 (  4.2%)   exact pixels differ: median 0%   median R4b score 0.00
+  -> R4b tolerates T4-skimage: 0/180 flagged, upper bound 2.0% -> YES
+
+PHOTO: honest copies flagged (count, Clopper-Pearson 95% upper bound); thresholds {'R3': 38.873, 'R4a': 0.026, 'R4b': 5.004}
+  T1-imagemagick  resize n= 39  R3   0 (  9.0%) R4a   0 (  9.0%) R4b   0 (  9.0%)   exact pixels differ: median 83%   median R4b score 0.97
+  T1-imagemagick  crop   n= 33  R3   0 ( 10.6%) R4a   0 ( 10.6%) R4b   0 ( 10.6%)   exact pixels differ: median 58%   median R4b score 1.03
+  -> R4b tolerates T1-imagemagick: 0/72 flagged, upper bound 5.0% -> NO
+  T2-ffmpeg       resize n= 39  R3   0 (  9.0%) R4a   0 (  9.0%) R4b   0 (  9.0%)   exact pixels differ: median 96%   median R4b score 1.38
+  T2-ffmpeg       crop   n= 33  R3   0 ( 10.6%) R4a   0 ( 10.6%) R4b   0 ( 10.6%)   exact pixels differ: median 91%   median R4b score 1.56
+  -> R4b tolerates T2-ffmpeg: 0/72 flagged, upper bound 5.0% -> NO
+  T3-libvips      resize n= 39  R3   0 (  9.0%) R4a   0 (  9.0%) R4b   0 (  9.0%)   exact pixels differ: median 82%   median R4b score 0.93
+  T3-libvips      crop   n= 33  R3   0 ( 10.6%) R4a   0 ( 10.6%) R4b   0 ( 10.6%)   exact pixels differ: median 48%   median R4b score 0.00
+  -> R4b tolerates T3-libvips: 0/72 flagged, upper bound 5.0% -> NO
+  T4-skimage      resize n= 39  R3   0 (  9.0%) R4a   0 (  9.0%) R4b   0 (  9.0%)   exact pixels differ: median 80%   median R4b score 1.13
+  T4-skimage      crop   n= 33  R3   0 ( 10.6%) R4a   0 ( 10.6%) R4b   0 ( 10.6%)   exact pixels differ: median 0%   median R4b score 0.00
+  -> R4b tolerates T4-skimage: 0/72 flagged, upper bound 5.0% -> NO

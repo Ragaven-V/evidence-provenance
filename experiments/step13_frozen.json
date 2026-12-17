@@ -1,0 +1,17 @@
+{
+ "R": 8,
+ "als_rounds": 3,
+ "proj_rounds": 3,
+ "lam": 0.0001,
+ "slack": 0.0,
+ "probe_amps": [
+  60,
+  50,
+  40,
+  40,
+  60
+ ],
+ "stat": "steps",
+ "pool": "norm",
+ "edge_pct": 0.5
+}

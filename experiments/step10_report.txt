@@ -1,0 +1,44 @@
+
+HONEST (10 copies)   thresholds: D0 0.002, D3 4.74, D4 5.79
+  093404 paint     q= 94  D0 0.0000   D3    0.94   D4   0.83   differing pixels  63.0%  mean diff 1.26  D0-best-resampler 0.0000 
+  093406 photos    q= 80  D0 0.0000   D3    2.50   D4   1.54   differing pixels  62.0%  mean diff 1.81  D0-best-resampler 0.0000 
+  093411 photopea  q= 90  D0 0.0000   D3    1.56   D4   2.33   differing pixels  64.4%  mean diff 1.38  D0-best-resampler 0.0000 
+  093412 paint     q= 94  D0 0.0000   D3    0.93   D4   1.05   differing pixels  59.8%  mean diff 0.99  D0-best-resampler 0.0000 
+  093424 photos    q= 80  D0 0.0000   D3    1.94   D4   2.85   differing pixels  61.3%  mean diff 1.72  D0-best-resampler 0.0000 
+  093427 photos    q= 80  D0 0.0000   D3    2.36   D4   2.33   differing pixels  43.7%  mean diff 0.70  D0-best-resampler 0.0000 
+  093431 paint     q= 94  D0 0.0000   D3    0.99   D4   0.84   differing pixels  68.9%  mean diff 1.33  D0-best-resampler 0.0000 
+  093511 photopea  q= 90  D0 0.0000   D3    2.30   D4   1.73   differing pixels  74.8%  mean diff 1.95  D0-best-resampler 0.0000 
+  093530 photopea  q= 90  D0 0.0000   D3    1.91   D4   2.50   differing pixels  86.1%  mean diff 3.19  D0-best-resampler 0.0000 
+  093538 paint     q= 94  D0 0.0000   D3    1.11   D4   1.18   differing pixels  69.1%  mean diff 1.45  D0-best-resampler 0.0000 
+  flagged: D0 0/10   D3 0/10   D4 advisory 0/10
+
+RESAVED (10 copies)   thresholds: D0 0.002, D3 4.74, D4 5.79
+  093404 paint     q= 94  D0 0.0000   D3    0.88   D4   1.04   differing pixels  64.0%  mean diff 1.28
+  093406 photos    q= 80  D0 0.0000   D3    2.50   D4   1.54   differing pixels  62.3%  mean diff 1.81
+  093411 photopea  q= 90  D0 0.0000   D3    1.56   D4   2.33   differing pixels  65.2%  mean diff 1.40
+  093412 paint     q= 94  D0 0.0000   D3    1.07   D4   1.08   differing pixels  61.5%  mean diff 1.03
+  093424 photos    q= 80  D0 0.0000   D3    1.94   D4   2.85   differing pixels  61.5%  mean diff 1.73
+  093427 photos    q= 80  D0 0.0000   D3    2.36   D4   2.33   differing pixels  43.8%  mean diff 0.70
+  093431 paint     q= 94  D0 0.0000   D3    1.00   D4   0.84   differing pixels  70.6%  mean diff 1.37
+  093511 photopea  q= 90  D0 0.0000   D3    2.31   D4   1.73   differing pixels  75.2%  mean diff 1.96
+  093530 photopea  q= 90  D0 0.0000   D3    1.91   D4   2.50   differing pixels  86.5%  mean diff 3.21
+  093538 paint     q= 94  D0 0.0000   D3    1.11   D4   1.14   differing pixels  70.2%  mean diff 1.47
+  flagged: D0 0/10   D3 0/10   D4 advisory 0/10
+
+EDITED (10 copies)   thresholds: D0 0.002, D3 4.74, D4 5.79
+  093404 paint     q= 94  D0 0.0000   D3   18.30*  D4   1.04   differing pixels  64.3%  mean diff 1.52
+  093406 photos    q= 80  D0 0.0000   D3   17.49*  D4   1.54   differing pixels  62.8%  mean diff 2.05
+  093411 photopea  q= 90  D0 0.0000   D3   17.24*  D4   2.33   differing pixels  65.4%  mean diff 1.63
+  093412 paint     q= 94  D0 0.0000   D3   23.49*  D4   1.05   differing pixels  62.3%  mean diff 1.28
+  093424 photos    q= 80  D0 0.0001   D3   21.34*  D4   2.85   differing pixels  61.9%  mean diff 1.94
+  093427 photos    q= 80  D0 0.0000   D3   25.00*  D4   2.33   differing pixels  44.7%  mean diff 0.94
+  093431 paint     q= 94  D0 0.0000   D3   11.67*  D4   0.84   differing pixels  70.8%  mean diff 1.60
+  093511 photopea  q= 90  D0 0.0000   D3   13.35*  D4   1.73   differing pixels  75.5%  mean diff 2.20
+  093530 photopea  q= 90  D0 0.0000   D3   16.50*  D4   2.50   differing pixels  86.7%  mean diff 3.44
+  093538 paint     q= 94  D0 0.0000   D3   14.11*  D4   1.14   differing pixels  70.4%  mean diff 1.71
+  flagged: D0 0/10   D3 10/10   D4 advisory 0/10
+
+PREREGISTERED STATEMENTS
+  D3 tolerates real-tool honest copies (<= 1 of 10 flagged): 0 flagged -> YES
+  D3 better than shipped rule (D0 flags >= 2 more): D0 0 vs D3 0 -> NO
+  Tolerance is not blindness (D3 flags >= 8 of 10 edited): 10 -> YES

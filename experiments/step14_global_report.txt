@@ -1,0 +1,9 @@
+Honest DEV fits: 324. Honest ranges: gain [0.9958, 1.0247]  offset [-0.5095, 0.1444]  mtf [0.6885, 1.0274]
+Honest TEST fits implausible: 6/240 = 2.5% (CP 95% upper 5.4%)
+  blur0.7       n=240  flagged by DP if the probe is left honest 0.72 | probe co-edited: flagged by DP 0.12, implausible fit 1.00 (gain 0.03  offset 0.00  mtf 1.00), either 1.00   medians: gain 1.001 offset +0.00 mtf 0.512
+  blur1.5       n=240  flagged by DP if the probe is left honest 1.00 | probe co-edited: flagged by DP 0.08, implausible fit 1.00 (gain 0.04  offset 0.01  mtf 1.00), either 1.00   medians: gain 1.000 offset -0.03 mtf 0.019
+  bright+8      n=240  flagged by DP if the probe is left honest 0.77 | probe co-edited: flagged by DP 0.92, implausible fit 1.00 (gain 0.83  offset 1.00  mtf 0.06), either 1.00   medians: gain 1.010 offset +7.75 mtf 0.916
+  contrast1.08  n=240  flagged by DP if the probe is left honest 0.75 | probe co-edited: flagged by DP 0.00, implausible fit 1.00 (gain 1.00  offset 0.17  mtf 0.01), either 1.00   medians: gain 1.083 offset +0.00 mtf 0.928
+  gamma0.9      n=240  flagged by DP if the probe is left honest 0.77 | probe co-edited: flagged by DP 0.98, implausible fit 1.00 (gain 0.69  offset 1.00  mtf 0.07), either 1.00   medians: gain 0.983 offset +7.86 mtf 0.917
+
+PART B STATEMENT: absorbed whole-image edits are exposed -> NO: a limit of DP

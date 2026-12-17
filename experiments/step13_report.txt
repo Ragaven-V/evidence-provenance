@@ -1,0 +1,24 @@
+
+===== SYN   thresholds from DEV honest: DP 0.747, D3 2.594   TEST honest n=540, main-set attacks n=1440
+  DP: honest flagged 6/540 = 1.11% (CP 95% upper 2.40%)   pooled TPR 0.852   noise 0.997  brightness 0.992  blur 0.444  copymove 0.975
+  D3: honest flagged 2/540 = 0.37% (CP 95% upper 1.33%)   pooled TPR 0.795   noise 1.000  brightness 0.981  blur 0.200  copymove 1.000
+  honest flagged per tool/pipeline (DP | D3):  pillow/two 0|0  opencv/two 3|1  imagemagick/one 0|0  imagemagick/two 3|0  ffmpeg/one 0|1  ffmpeg/two 0|0  libvips/one 0|0  libvips/two 0|0  skimage/two 0|0
+  TPR per tool (DP | D3):  pillow 0.84|0.82  opencv 0.86|0.80  imagemagick 0.85|0.78  ffmpeg 0.83|0.78  libvips 0.88|0.79  skimage 0.85|0.80
+  ladder brightness (grey levels, 1% area):  2: DP 0.23 D3 0.01  4: DP 0.39 D3 0.12  8: DP 0.78 D3 0.92  16: DP 0.99 D3 1.00
+  ladder blur (sigma, 2% area):  1: DP 0.41 D3 0.00  2: DP 0.62 D3 0.24  3: DP 0.66 D3 0.57
+  RULE 1 (DP honest upper bound <= 3%): 2.40% -> ok
+  RULE 2 (DP - D3 >= 0.05, CI excludes 0): +0.057, 95% CI [+0.044, +0.071] -> ok
+  -> DP is PROMISING on syn
+
+===== PHOTO   thresholds from DEV honest: DP 0.737, D3 3.817   TEST honest n=324, main-set attacks n=864
+  DP: honest flagged 3/324 = 0.93% (CP 95% upper 2.68%)   pooled TPR 0.931   noise 1.000  brightness 1.000  blur 0.736  copymove 0.986
+  D3: honest flagged 6/324 = 1.85% (CP 95% upper 3.99%)   pooled TPR 0.729   noise 1.000  brightness 0.829  blur 0.120  copymove 0.968
+  honest flagged per tool/pipeline (DP | D3):  pillow/two 0|0  opencv/two 2|6  imagemagick/one 0|0  imagemagick/two 1|0  ffmpeg/one 0|0  ffmpeg/two 0|0  libvips/one 0|0  libvips/two 0|0  skimage/two 0|0
+  TPR per tool (DP | D3):  pillow 0.94|0.69  opencv 0.91|0.75  imagemagick 0.94|0.73  ffmpeg 0.93|0.74  libvips 0.96|0.76  skimage 0.90|0.70
+  ladder brightness (grey levels, 1% area):  2: DP 0.22 D3 0.03  4: DP 0.40 D3 0.05  8: DP 0.75 D3 0.30  16: DP 1.00 D3 0.71
+  ladder blur (sigma, 2% area):  1: DP 0.66 D3 0.03  2: DP 0.88 D3 0.25  3: DP 0.86 D3 0.50
+  RULE 1 (DP honest upper bound <= 3%): 2.68% -> ok
+  RULE 2 (DP - D3 >= 0.05, CI excludes 0): +0.201, 95% CI [+0.170, +0.231] -> ok
+  -> DP is PROMISING on photo
+
+OVERALL: PROMISING in both domains

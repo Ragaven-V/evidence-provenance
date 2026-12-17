@@ -1,0 +1,43 @@
+thresholds {'syn': {'R3': 53.59015625000003, 'R4a': 0.019834375000000008, 'R4b': 2.9880003142356903}, 'photo': {'R3': 38.87265624999999, 'R4a': 0.025993489583333307, 'R4b': 5.0035307264328}}
+
+SYN: MEDIAN UNDETECTED AMPLITUDE (cap 120, 240 attacks per cell; blur sigma = amp/20)
+  brightness random  0.10%  R3=  66.1  R4a= 120.0  R4b=  11.7  R4b lowest
+  brightness random  0.50%  R3=  50.6  R4a= 120.0  R4b=   6.6  R4b lowest
+  brightness random  2.00%  R3=  43.6  R4a=  51.6  R4b=   5.6  R4b lowest
+  brightness hide    0.10%  R3=  53.9  R4a= 120.0  R4b=  26.7  R4b lowest
+  brightness hide    0.50%  R3=  38.0  R4a= 120.0  R4b=   9.8  R4b lowest
+  brightness hide    2.00%  R3=  33.8  R4a=  58.1  R4b=   5.6  R4b lowest
+  texture    random  0.10%  R3= 120.0  R4a= 120.0  R4b=  29.8  R4b lowest
+  texture    random  0.50%  R3= 110.4  R4a= 120.0  R4b=  18.8  R4b lowest
+  texture    random  2.00%  R3=  98.9  R4a= 120.0  R4b=  15.5  R4b lowest
+  texture    hide    0.10%  R3= 120.0  R4a= 120.0  R4b=  60.5  R4b lowest
+  texture    hide    0.50%  R3=  94.0  R4a= 120.0  R4b=  24.4  R4b lowest
+  texture    hide    2.00%  R3=  83.0  R4a= 120.0  R4b=  15.9  R4b lowest
+  blur       random  0.10%  R3= 120.0  R4a= 120.0  R4b= 120.0  R4b lowest
+  blur       random  0.50%  R3= 120.0  R4a= 120.0  R4b= 120.0  R4b lowest
+  blur       random  2.00%  R3= 120.0  R4a= 120.0  R4b=  64.0  R4b lowest
+  blur       hide    0.10%  R3= 120.0  R4a= 120.0  R4b= 120.0  R4b lowest
+  blur       hide    0.50%  R3= 120.0  R4a= 120.0  R4b= 120.0  R4b lowest
+  blur       hide    2.00%  R3= 120.0  R4a= 120.0  R4b= 120.0  R4b lowest
+  STATEMENT (syn): R4b lowest in 12 of 12 brightness/texture cells (need 10) -> YES
+
+PHOTO: MEDIAN UNDETECTED AMPLITUDE (cap 120, 216 attacks per cell; blur sigma = amp/20)
+  brightness random  0.10%  R3=  49.7  R4a= 120.0  R4b=  26.7  R4b lowest
+  brightness random  0.50%  R3=  36.6  R4a= 120.0  R4b=  17.8  R4b lowest
+  brightness random  2.00%  R3=  34.7  R4a= 120.0  R4b=  12.7  R4b lowest
+  brightness hide    0.10%  R3=  46.9  R4a= 120.0  R4b=  54.8  
+  brightness hide    0.50%  R3=  33.8  R4a= 120.0  R4b=  28.6  R4b lowest
+  brightness hide    2.00%  R3=  31.9  R4a= 120.0  R4b=  19.7  R4b lowest
+  texture    random  0.10%  R3= 118.4  R4a= 120.0  R4b=  60.9  R4b lowest
+  texture    random  0.50%  R3=  80.2  R4a= 120.0  R4b=  37.7  R4b lowest
+  texture    random  2.00%  R3=  72.7  R4a= 120.0  R4b=  30.5  R4b lowest
+  texture    hide    0.10%  R3= 113.9  R4a= 120.0  R4b= 116.7  
+  texture    hide    0.50%  R3=  77.8  R4a= 120.0  R4b=  65.2  R4b lowest
+  texture    hide    2.00%  R3=  71.2  R4a= 120.0  R4b=  46.9  R4b lowest
+  blur       random  0.10%  R3= 120.0  R4a= 120.0  R4b= 120.0  R4b lowest
+  blur       random  0.50%  R3= 120.0  R4a= 120.0  R4b= 120.0  R4b lowest
+  blur       random  2.00%  R3= 120.0  R4a= 120.0  R4b=  84.6  R4b lowest
+  blur       hide    0.10%  R3= 120.0  R4a= 120.0  R4b= 120.0  R4b lowest
+  blur       hide    0.50%  R3= 120.0  R4a= 120.0  R4b= 120.0  R4b lowest
+  blur       hide    2.00%  R3= 120.0  R4a= 120.0  R4b= 120.0  R4b lowest
+  STATEMENT (photo): R4b lowest in 10 of 12 brightness/texture cells (need 10) -> YES

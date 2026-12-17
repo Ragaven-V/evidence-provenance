@@ -1,0 +1,14 @@
+MEDIAN EVADED AMPLITUDE (grey levels; 60 = no limit found; lower is better for the defender)
+  brightness random  0.10%  D0= 60.0  D1= 60.0  D3= 10.8
+  brightness random  0.50%  D0= 60.0  D1= 60.0  D3=  6.8  ok
+  brightness random  2.00%  D0= 60.0  D1= 60.0  D3=  5.9  ok
+  brightness hide    0.10%  D0= 60.0  D1= 60.0  D3= 25.3
+  brightness hide    0.50%  D0= 60.0  D1= 60.0  D3=  9.4  ok
+  brightness hide    2.00%  D0= 60.0  D1= 60.0  D3=  5.9  ok
+  texture    random  0.10%  D0= 60.0  D1= 60.0  D3= 27.2
+  texture    random  0.50%  D0= 60.0  D1= 60.0  D3= 17.8  ok
+  texture    random  2.00%  D0= 60.0  D1= 60.0  D3= 14.2  ok
+  texture    hide    0.10%  D0= 60.0  D1= 60.0  D3= 58.4
+  texture    hide    0.50%  D0= 60.0  D1= 60.0  D3= 23.2  ok
+  texture    hide    2.00%  D0= 60.0  D1= 60.0  D3= 15.4  ok
+PREREGISTERED RULE: MET

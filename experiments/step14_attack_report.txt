@@ -1,0 +1,30 @@
+
+SYN: median largest undetected amplitude (cap 120; 30 cases per cell; blur sigma = amplitude / 20). Thresholds {'DP': 0.7465524443432768, 'D3': 2.5937198781967163}
+  brightness  0.1%   DP    8.4   D3   27.7   DP lower or equal
+  brightness  0.5%   DP    5.6   D3    8.9   DP lower or equal
+  brightness  2.0%   DP    5.6   D3    4.7   D3 lower
+  texture     0.1%   DP   45.9   D3   71.7   DP lower or equal
+  texture     0.5%   DP   30.5   D3   20.6   D3 lower
+  texture     2.0%   DP   26.7   D3   12.2   D3 lower
+  blur        0.1%   DP  120.0   D3  120.0   DP lower or equal
+  blur        0.5%   DP  120.0   D3  120.0   DP lower or equal
+  blur        2.0%   DP  120.0   D3  120.0   DP lower or equal
+  brightness, all areas, by JPEG quality (median DP | D3): q50: 13.1 | 11.2 (n=9)  q75: 5.6 | 9.4 (n=6)  q90: 1.9 | 6.6 (n=9)  q95: 3.3 | 7.5 (n=6)
+  honest copy already flagged: DP 0, D3 0 of 30 cases
+  STATEMENT (syn): DP lower or equal in 6 of 9 cells (need 7) -> NO
+
+PHOTO: median largest undetected amplitude (cap 120; 36 cases per cell; blur sigma = amplitude / 20). Thresholds {'DP': 0.7373174202898095, 'D3': 3.8166802763938894}
+  brightness  0.1%   DP    8.4   D3   41.2   DP lower or equal
+  brightness  0.5%   DP    4.7   D3   19.7   DP lower or equal
+  brightness  2.0%   DP    3.8   D3   13.1   DP lower or equal
+  texture     0.1%   DP   40.8   D3   89.1   DP lower or equal
+  texture     0.5%   DP   29.5   D3   45.5   DP lower or equal
+  texture     2.0%   DP   25.3   D3   27.7   DP lower or equal
+  blur        0.1%   DP  120.0   D3  120.0   DP lower or equal
+  blur        0.5%   DP  120.0   D3  120.0   DP lower or equal
+  blur        2.0%   DP  120.0   D3  120.0   DP lower or equal
+  brightness, all areas, by JPEG quality (median DP | D3): q50: 12.2 | 27.2 (n=13)  q75: 5.6 | 27.2 (n=6)  q90: 1.9 | 19.7 (n=10)  q95: 0.9 | 15.0 (n=7)
+  honest copy already flagged: DP 2, D3 1 of 36 cases
+  STATEMENT (photo): DP lower or equal in 9 of 9 cells (need 7) -> YES
+
+PART A OVERALL: NOT SUPPORTED

@@ -1,0 +1,7 @@
+D3         dev TPR@1%FPR = 0.988
+D3b_0.25   dev TPR@1%FPR = 0.883
+D3b_0.5    dev TPR@1%FPR = 0.922
+D3b_1.0    dev TPR@1%FPR = 0.943
+D3b_2.0    dev TPR@1%FPR = 0.949
+D3b_4.0    dev TPR@1%FPR = 0.951
+frozen: D3b_4.0

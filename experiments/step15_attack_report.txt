@@ -1,0 +1,14 @@
+PART B. Median largest undetected amplitude (cap 120; 40 TEST scenes per cell; blur sigma = amplitude / 20). Statistic L2e05.
+  brightness  0.1%   DP2    3.3   D3   30.0   DP2 lower or equal
+  brightness  0.5%   DP2    1.9   D3    8.4   DP2 lower or equal
+  brightness  2.0%   DP2    1.9   D3    4.7   DP2 lower or equal
+  texture     0.1%   DP2   18.8   D3   59.1   DP2 lower or equal
+  texture     0.5%   DP2   10.3   D3   18.8   DP2 lower or equal
+  texture     2.0%   DP2    9.8   D3   12.2   DP2 lower or equal
+  blur        0.1%   DP2  120.0   D3  120.0   DP2 lower or equal
+  blur        0.5%   DP2  120.0   D3  120.0   DP2 lower or equal
+  blur        2.0%   DP2  120.0   D3  120.0   DP2 lower or equal
+  brightness, all areas, by JPEG quality (median DP2 | D3): q50: 5.2 | 11.7 (n=6)  q75: 2.8 | 8.4 (n=14)  q90: 1.9 | 8.4 (n=9)  q95: 0.9 | 8.4 (n=11)
+  texture, all areas, by JPEG quality (median DP2 | D3): q50: 35.6 | 34.7 (n=6)  q75: 17.8 | 21.1 (n=14)  q90: 8.4 | 18.8 (n=9)  q95: 6.6 | 13.1 (n=11)
+  honest copy already flagged: DP2 0, D3 0 of 40 cases
+PART B: DP2 lower or equal in 9 of 9 cells (need 7) -> YES

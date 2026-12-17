@@ -1,0 +1,14 @@
+MEDIAN UNDETECTED AMPLITUDE (lower is better):
+  brightness random  0.10%  D3= 10.8  D3b= 23.9  
+  brightness random  0.50%  D3=  6.8  D3b= 17.8  
+  brightness random  2.00%  D3=  5.9  D3b= 17.8  
+  brightness hide    0.10%  D3= 25.8  D3b= 27.9  
+  brightness hide    0.50%  D3=  9.8  D3b= 17.8  
+  brightness hide    2.00%  D3=  5.9  D3b= 15.9  
+  texture    random  0.10%  D3= 27.4  D3b= 57.9  
+  texture    random  0.50%  D3= 17.8  D3b= 40.4  
+  texture    random  2.00%  D3= 14.3  D3b= 35.9  
+  texture    hide    0.10%  D3= 59.6  D3b= 60.0  
+  texture    hide    0.50%  D3= 23.9  D3b= 43.6  
+  texture    hide    2.00%  D3= 15.7  D3b= 36.6  
+cells where D3b <= 0.75 x D3: 0 of 12 (rule (b) needs 8)

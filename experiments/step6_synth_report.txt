@@ -1,0 +1,14 @@
+POOLED TPR@1%FPR (test, mean over seeds): D3=0.778  D4=0.135  D5=0.808
+Per edit type (pooled over seeds):
+  noise     D3=1.00  D4=0.00  D5=1.00
+  brightnessD3=0.97  D4=0.00  D5=0.96
+  blur      D3=0.15  D4=0.29  D5=0.28
+  copymove  D3=0.99  D4=0.25  D5=0.99
+BLUR TPR D5 - D3: +0.130  95% CI [+0.100, +0.153]
+POOLED D5 - D3: +0.030
+Honest classes above threshold:
+  L0 n=1200  D3=0.000  D4=0.000  D5=0.000
+  L1 n=598  D3=0.052  D4=0.057  D5=0.057
+  L2 n=1200  D3=0.013  D4=0.017  D5=0.013
+  L3 n=1200  D3=0.000  D4=0.000  D5=0.000
+  L4 n=1200  D3=0.007  D4=0.000  D5=0.003

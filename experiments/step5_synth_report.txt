@@ -1,0 +1,17 @@
+PRIMARY TPR@1%FPR (test, mean over seeds):
+  D0: 0.087  (per seed [0.071, 0.106, 0.071, 0.084, 0.105])
+  D3: 0.778  (per seed [0.78, 0.781, 0.779, 0.774, 0.773])
+  D3b: 0.749  (per seed [0.745, 0.756, 0.761, 0.74, 0.743])
+  D3b - D3: -0.028  95% CI [-0.042, -0.008]
+Per edit type (pooled oracle thresholds):
+  noise     D0=0.17  D3=1.00  D3b=1.00
+  brightnessD0=0.00  D3=0.97  D3b=0.84
+  blur      D0=0.00  D3=0.14  D3b=0.17
+  copymove  D0=0.21  D3=0.99  D3b=0.98
+Honest classes above threshold:
+  L0 n=1200  D0=0.000  D3=0.000  D3b=0.000
+  L1 n=612  D0=0.000  D3=0.062  D3b=0.072
+  L2 n=1200  D0=0.000  D3=0.011  D3b=0.000
+  L3 n=1200  D0=0.046  D3=0.000  D3b=0.000
+  L4 n=1200  D0=0.000  D3=0.003  D3b=0.009
+Quality read from file equals declared (L0, L1, L3, L4): 1.000

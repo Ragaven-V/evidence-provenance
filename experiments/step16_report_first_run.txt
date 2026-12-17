@@ -1,0 +1,22 @@
+PART A. Response accepted when at least 50% of its non-zero coefficients are explained. 240 cases.
+  honest     rejected 0/240 (CP 95% upper 1.53%)   share min 0.809 median 0.908 max 0.967
+  other_seed accepted 0/240 (CP 95% upper 1.53%)   share min 0.004 median 0.008 max 0.021
+  scene      accepted 0/240 (CP 95% upper 1.53%)   share min 0.006 median 0.035 max 0.062
+  A1 (honest rejected, upper <= 3%): ok    A2 (wrong accepted, upper <= 3% each): ok
+PART A: SUPPORTED
+
+PART B. DP2 as frozen in step 15 (statistic L2e05, threshold 18.954). 40 scenes, 4 fixed edits each = 160 pairs, 16 probes per scene.
+  attacker may pick among  2 seeds: detected with bound seed 0.606, with chosen seed 0.594, drop +0.012  95% CI [+0.000, +0.031]
+  attacker may pick among  4 seeds: detected with bound seed 0.606, with chosen seed 0.569, drop +0.037  95% CI [+0.006, +0.088]
+  attacker may pick among  8 seeds: detected with bound seed 0.606, with chosen seed 0.562, drop +0.044  95% CI [+0.012, +0.085]
+  attacker may pick among 16 seeds: detected with bound seed 0.606, with chosen seed 0.556, drop +0.050  95% CI [+0.012, +0.100]
+  detection by a single seed, averaged over all 16: 0.598   (bound seed: 0.606)
+    brightness2   bound 0.53   all 16 detect 0.42   any of 16 detects 0.57
+    brightness4   bound 0.82   all 16 detect 0.80   any of 16 detects 0.85
+    texture6      bound 0.33   all 16 detect 0.30   any of 16 detects 0.35
+    texture12     bound 0.75   all 16 detect 0.70   any of 16 detects 0.78
+  room, brightness on 0.5%: median with bound seed 1.4, with best of 16 1.9; median ratio 1.00 (n=34); best seed gives at least 1.25x room in 6% of scenes
+  room, texture on 0.5%: median with bound seed 7.5, with best of 16 8.0; median ratio 1.00 (n=39); best seed gives at least 1.25x room in 8% of scenes
+  honest copy flagged: bound seed 1/40; under at least one of 16 seeds 2/40; all seed-copy pairs 11/640
+  share of the response explained, all 640 honest fits: min 0.808 median 0.907
+  STATEMENT B (drop with 16 seeds >= 0.05 and CI excludes 0): +0.050 [+0.012, +0.100] -> NOT SUPPORTED

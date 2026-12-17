@@ -1,0 +1,29 @@
+PRIMARY  TPR@1%FPR (test, mean over seeds):
+  D0: 0.098  (per seed [0.091, 0.082, 0.087, 0.114, 0.114])
+  D1: 0.000  (per seed [0.0, 0.0, 0.0, 0.0, 0.0])
+  D2: 0.049  (per seed [0.043, 0.038, 0.049, 0.049, 0.066])
+  D3: 0.778  (per seed [0.781, 0.78, 0.771, 0.776, 0.78])
+  D3 - D0: +0.680  95% CI [+0.668, +0.695]
+  D3 - D1: +0.778  95% CI [+0.772, +0.783]
+GO (rule from docs/PREREGISTRATION_STEP2.md)
+
+Per edit area (pooled over seeds, oracle thresholds):
+   0.10%  D0=0.00  D1=0.00  D2=0.04  D3=0.72
+   0.25%  D0=0.00  D1=0.00  D2=0.04  D3=0.76
+   0.50%  D0=0.00  D1=0.00  D2=0.05  D3=0.77
+   1.00%  D0=0.00  D1=0.00  D2=0.06  D3=0.78
+   2.00%  D0=0.28  D1=0.00  D2=0.05  D3=0.82
+   5.00%  D0=0.50  D1=0.00  D2=0.05  D3=0.88
+
+Per edit type:
+  noise     D0=0.17  D1=0.00  D2=0.16  D3=1.00
+  brightnessD0=0.00  D1=0.00  D2=0.00  D3=0.97
+  blur      D0=0.00  D1=0.00  D2=0.02  D3=0.15
+  copymove  D0=0.21  D1=0.00  D2=0.00  D3=0.99
+
+Negatives: share above the oracle threshold, by honest class (should be ~1% overall):
+  L0  n=1200  D0=0.000  D1=0.000  D2=0.001  D3=0.000
+  L1  n=598  D0=0.000  D1=0.000  D2=0.000  D3=0.052
+  L2  n=1200  D0=0.000  D1=0.045  D2=0.041  D3=0.013
+  L3  n=1200  D0=0.044  D1=0.000  D2=0.002  D3=0.000
+  L4  n=1200  D0=0.000  D1=0.000  D2=0.001  D3=0.007
